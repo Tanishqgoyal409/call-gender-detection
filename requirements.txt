@@ -1,0 +1,1 @@
+pytest==9.2.0    # tests only; the tool itself needs only the Python 3.12 standard library

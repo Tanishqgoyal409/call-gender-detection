@@ -1,0 +1,51 @@
+﻿transcript_id,result,turn_scores
+AVT-001,female (-34),T4 -1 ma'am | T6 -1 ma'am | T8 -1 ma'am | T10 -1 ma'am | T14 -1 ma'am | T16 -1 ma'am | T20 -1 ma'am | T21 -3 name Farina | T23 -1 ma'am | T25 -1 ma'am | T27 -1 ma'am | T31 -1 ma'am | T35 -1 ma'am | T42 -1 ma'am | T45 -1 ma'am | T47 -1 ma'am | T50 -1 ma'am | T54 -1 ma'am | T58 -1 ma'am | T60 -1 ma'am | T62 -1 ma'am | T63 -3 my husband | T66 -1 ma'am | T66 -3 agent: your husband | T70 -1 ma'am | T72 -1 ma'am | T73 -0.5 name Farina again | T74 -1 ma'am | T74 -0.5 name Farina again
+AVT-002,male (+18.5),T2 +1 sir | T4 +1 sir | T13 +1 sir | T27 +1 sir | T35 +1 sir | T42 +1 sir | T44 +1 sir | T53 +1 sir | T61 +1 sir | T63 +1 sir | T65 +1 sir | T75 +1 sir | T76 +3 name Ritesh | T77 +1 sir | T77 +0.5 name Ritesh again | T79 +1 sir | T87 +1 sir
+AVT-003,male (+7),T3 +1 sir | T120 +3 my wife | T126 +3 my wife
+AVT-004,male (+14),T1 +1 sir | T1 +2 name Vikram | T3 +1 sir | T15 +1 sir | T29 +1 sir | T34 +1 sir | T41 +1 sir | T47 +1 sir | T49 +1 sir | T52 +1 sir | T62 +1 sir | T86 +1 sir | T91 +1 sir
+AVT-005,male (+19),T2 +1 sir | T2 +3 name Mahesh | T26 +1 sir | T30 +1 sir | T35 +1 sir | T37 +1 sir | T40 +1 sir | T42 +1 sir | T46 +1 sir | T48 +1 sir | T51 +1 sir | T53 +1 sir | T55 +1 sir | T59 +1 sir | T62 +1 sir | T67 +1 sir | T68 +1 sir
+AVT-006,male (+18),T1 +1 sir | T1 +3 name Prakash | T6 +1 sir | T8 +1 sir | T12 +1 sir | T18 +0.5 name Prakash again | T22 +0.5 name Prakash again | T24 +1 sir | T34 +1 sir | T37 +1 sir | T49 +1 sir | T53 +1 sir | T57 +1 sir | T59 +1 sir | T64 +1 sir | T66 +1 sir | T72 +1 sir
+AVT-007,male (+10),T4 +3 name Kartik | T8 +1 sir | T18 +1 sir | T26 +1 sir | T32 +1 sir | T34 +1 sir | T42 +1 sir | T44 +1 sir
+AVT-008,both (male T4-9 +6; female T10-55 -7; male T79-94 +3),T4 +3 male family role | T9 +3 my wife | T10 -2 handover to a woman | T39 -1 ma'am | T43 -1 ma'am | T55 -3 my husband | T79 +1 sir | T91 +1 sir | T94 +1 sir
+AVT-009,male (+13),T5 +1 sir | T14 +1 sir | T16 +1 sir | T18 +1 sir | T22 +1 sir | T35 +1 sir | T45 +1 sir | T47 +1 sir | T49 +1 sir | T53 +1 sir | T58 +1 sir | T62 +1 sir | T66 +1 sir
+AVT-010,female (-19),T4 -1 ma'am | T6 -1 ma'am | T8 -1 ma'am | T10 -1 ma'am | T12 -1 ma'am | T16 -1 ma'am | T18 -1 ma'am | T21 -1 ma'am | T27 -1 ma'am | T35 -1 mam | T43 -1 mam | T58 -1 mam | T61 -1 ma'am | T63 -1 ma'am | T67 -1 ma'am | T76 -1 ma'am | T80 -1 ma'am | T82 -1 ma'am | T86 -1 ma'am
+AVT-011,female (-23),T2 -1 ma'am | T4 -1 ma'am | T6 -1 ma'am | T8 -1 ma'am | T14 -1 ma'am | T16 -1 ma'am | T24 -1 ma'am | T26 -3 my husband | T27 -1 ma'am | T29 -1 ma'am | T34 -1 ma'am | T35 -1 ma'am | T39 -1 ma'am | T42 -3 my husband | T56 -1 ma'am | T68 -1 ma'am | T70 -1 ma'am | T83 -1 ma'am | T85 -1 ma'am
+AVT-012,male (+15),T2 +1 sir | T14 +1 sir | T22 +3 my wife | T26 +1 sir | T31 +1 sir | T35 +1 sir | T40 +1 sir | T42 +1 sir | T49 +1 sir | T53 +1 sir | T55 +1 sir | T57 +1 sir | T65 +1 sir
+AVT-013,male (+24),T2 +2 name Sajid | T4 +1 sir | T10 +1 sir | T16 +1 sir | T28 +1 sir | T30 +1 sir | T32 +1 sir | T34 +1 sir | T38 +1 sir | T48 +1 sir | T52 +1 sir | T59 +1 sir | T62 +1 sir | T70 +1 sir | T74 +1 sir | T77 +1 sir | T79 +1 sir | T81 +1 sir | T85 +1 sir | T87 +1 sir | T89 +1 sir | T93 +1 sir | T97 +1 sir
+AVT-014,male (+12.5),T3 +1 sir | T3 +3 name Bhaskar | T5 +1 sir | T5 +0.5 name Bhaskar again | T15 +1 sir | T19 +1 sir | T23 +1 sir | T34 +1 sir | T54 +1 sir | T59 +1 sir | T62 +1 sir
+AVT-015,male (+1),T10 +1 sir
+AVT-016,female (-29.5),T1 -2 name Meera | T5 -1 ma'am | T7 -1 ma'am | T9 -1 ma'am | T11 -1 ma'am | T14 -1 ma'am | T16 -1 ma'am | T20 -1 ma'am | T24 -1 ma'am | T26 -1 ma'am | T28 -1 ma'am | T31 -1 ma'am | T33 -1 ma'am | T37 -1 ma'am | T46 -1 ma'am | T48 -1 ma'am | T56 -1 ma'am | T58 -1 ma'am | T59 -3 my husband | T66 -1 ma'am | T70 -1 ma'am | T78 -1 ma'am | T82 -2 name Leela | T84 -0.5 name Leela again | T88 -1 ma'am | T90 -1 ma'am
+AVT-017,male (+12),T2 +1 sir | T4 +1 sir | T6 +1 sir | T8 +1 sir | T26 +1 sir | T29 +1 sir | T30 +1 sir | T36 +1 sir | T38 +1 sir | T39 +1 sir | T56 +1 sir | T60 +1 sir
+AVT-018,male (+8),T2 +1 sir | T12 +1 sir | T16 +1 sir | T27 +1 sir | T31 +1 sir | T39 +1 sir | T43 +1 sir | T47 +1 sir
+AVT-019,male (+1),T62 +1 sir
+AVT-020,male (+23),T4 +1 sir | T10 +1 sir | T16 +1 sir | T41 +1 sir | T45 +1 sir | T47 +1 sir | T55 +1 sir | T57 +1 sir | T59 +1 sir | T60 +3 my wife | T69 +1 sir | T73 +1 sir | T76 +1 sir | T77 +3 my wife | T81 +1 sir | T90 +1 sir | T102 +1 sir | T104 +1 sir | T110 +1 sir
+AVT-021,female (-13),T2 -1 ma'am | T4 -1 ma'am | T8 -1 ma'am | T12 -1 ma'am | T16 -1 ma'am | T19 -1 ma'am | T27 -1 ma'am | T29 -1 ma'am | T32 -1 ma'am | T34 -1 ma'am | T36 -1 ma'am | T40 -1 ma'am | T78 -1 ma'am
+AVT-022,male (+4),T3 +1 sir | T5 +1 sir | T7 +1 sir | T17 +1 sir
+AVT-023,female (-18.5),T2 -1 ma'am | T4 -1 ma'am | T8 -1 ma'am | T11 -1 ma'am | T17 -1 ma'am | T19 -2 name Pooja | T21 -1 ma'am | T26 -1 ma'am | T30 -1 ma'am | T32 -1 ma'am | T38 -1 ma'am | T42 -1 ma'am | T47 -1 ma'am | T56 -0.5 name Pooja again | T58 -1 ma'am | T60 -1 ma'am | T69 -1 ma'am | T73 -1 ma'am
+AVT-024,male (+13.5),T2 +2 name Rivan | T4 +1 sir | T4 +0.5 name Rivan again | T22 +1 sir | T24 +1 sir | T34 +1 sir | T42 +1 sir | T44 +1 sir | T48 +1 sir | T50 +1 sir | T52 +1 sir | T54 +1 sir | T56 +1 sir
+AVT-025,female (-24.5),T2 -1 ma'am | T8 -1 ma'am | T10 -1 ma'am | T12 -1 ma'am | T14 -1 ma'am | T16 -1 ma'am | T17 -3 self: woman | T20 -1 ma'am | T22 -1 ma'am | T24 -1 ma'am | T26 -1 ma'am | T28 -1 ma'am | T30 -1 ma'am | T32 -1 ma'am | T34 -1 ma'am | T36 -1 ma'am | T38 -1 ma'am | T39 -1 ma'am | T43 -1 ma'am | T51 -1 ma'am | T52 -2 name Roshni | T53 -0.5 name Roshni again
+AVT-026,female (-3),T2 -1 ma'am | T10 -1 ma'am | T26 -1 ma'am
+AVT-027,male (+8),T4 +1 sir | T6 +1 sir | T10 +1 sir | T29 +1 sir | T34 +1 sir | T47 +1 sir | T56 +1 sir | T58 +1 sir
+AVT-028,female (-11),T2 -1 ma'am | T24 -3 body: female | T25 -3 my husband | T28 -1 ma'am | T31 -1 ma'am | T35 -1 ma'am | T40 -1 ma'am
+AVT-029,male (+3),T40 +1 sir | T55 +1 sir | T66 +1 sir
+AVT-030,female (-9),T22 -2 name Nandita | T39 -1 ma'am | T43 -1 ma'am | T56 -1 ma'am | T62 -1 ma'am | T68 -1 ma'am | T75 -1 ma'am | T77 -1 ma'am
+AVT-031,male (+5),T19 +1 sir | T65 +1 sir | T79 +3 my wife
+AVT-032,male (+6),T1 +3 name Vikram | T47 +0.5 name Vikram again | T95 +1 sir | T96 +0.5 name Vikram again | T102 +1 sir
+AVT-033,male (+6),T2 +3 name R | T4 +1 sir | T10 +1 sir | T20 +1 sir
+AVT-034,male (+9),T9 +3 my wife | T20 +1 sir | T30 +1 sir | T35 +1 sir | T39 +1 sir | T41 +1 sir | T49 +1 sir
+AVT-035,male (+5.5),T1 +1 sir | T17 +1 sir | T18 +2 name Sameer | T20 +0.5 name Sameer again | T30 +0.5 name Sameer again | T43 +0.5 name Sameer again
+AVT-036,female (-11),T4 -1 ma'am | T18 -3 agent: your husband | T24 -1 ma'am | T26 -1 ma'am | T28 -1 ma'am | T32 -1 ma'am | T38 -1 ma'am | T45 -1 ma'am | T89 -1 ma'am
+AVT-037,female (-11.5),T2 -1 ma'am | T8 -1 ma'am | T28 -1 ma'am | T30 -1 ma'am | T37 -1 ma'am | T55 -1 ma'am | T57 -1 ma'am | T71 -3 name Kavita | T72 -0.5 name Kavita again | T74 -1 ma'am
+AVT-038,male (+6),T40 +1 sir | T46 +1 sir | T48 +1 sir | T70 +1 sir | T73 +1 sir | T77 +1 sir
+AVT-039,male (+2.5),T59 +2 name Zayan | T60 +0.5 name Zayan again
+AVT-040,male (+18),T2 +1 sir | T4 +1 sir | T6 +1 sir | T16 +1 sir | T26 +1 sir | T41 +1 sir | T43 +1 sir | T47 +1 sir | T51 +1 sir | T57 +1 sir | T59 +1 sir | T64 +1 sir | T68 +1 sir | T70 +1 sir | T73 +1 sir | T85 +1 sir | T87 +1 sir | T88 +1 sir
+AVT-041,male (+26.5),T2 +1 sir | T2 +3 name Dev | T6 +1 sir | T12 +1 sir | T16 +1 sir | T18 +1 sir | T20 +1 sir | T22 +1 sir | T25 +1 sir | T33 +1 sir | T41 +1 sir | T43 +1 sir | T45 +1 sir | T48 +1 sir | T50 +1 sir | T52 +1 sir | T56 +1 sir | T58 +1 sir | T67 +1 sir | T72 +1 sir | T72 +0.5 name Dev again | T74 +1 sir | T78 +1 sir | T80 +1 sir | T83 +1 sir
+AVT-042,male (+1),T5 +1 sir
+AVT-043,female (-14),T1 -1 ma'am | T1 -3 name Leela | T3 -1 ma'am | T17 -1 ma'am | T25 -1 ma'am | T27 -1 ma'am | T29 -1 ma'am | T35 -1 ma'am | T37 -1 ma'am | T41 -1 ma'am | T50 -1 ma'am | T54 -1 ma'am
+AVT-044,male (+5.5),T2 +1 sir | T87 +1 sir | T88 +3 name Naren | T89 +0.5 name Naren again
+AVT-045,male (+8),T11 +1 sir | T17 +1 sir | T35 +1 sir | T42 +1 sir | T45 +1 sir | T53 +1 sir | T55 +1 sir | T60 +1 sir
+AVT-046,female (-20),T3 -1 ma'am | T5 -1 ma'am | T7 -1 ma'am | T9 -1 ma'am | T11 -1 ma'am | T13 -1 ma'am | T15 -1 ma'am | T17 -1 ma'am | T19 -1 ma'am | T21 -1 ma'am | T24 -1 ma'am | T26 -1 ma'am | T28 -1 ma'am | T30 -1 ma'am | T32 -1 ma'am | T34 -1 ma'am | T38 -1 ma'am | T40 -1 ma'am | T43 -1 ma'am | T48 -1 ma'am
+AVT-047,male (+12),T2 +1 sir | T4 +1 sir | T5 +1 sir | T27 +1 sir | T29 +1 sir | T31 +1 sir | T37 +1 sir | T49 +1 sir | T69 +1 sir | T76 +1 sir | T102 +1 sir | T126 +1 sir
+AVT-048,male (+2),T53 +1 sir | T71 +1 sir
+AVT-049,male (+3),T62 +3 name Pranav
+AVT-050,male (+9.5),T1 +3 name Naren | T3 +0.5 name Naren again | T9 +1 sir | T20 +1 sir | T27 +1 sir | T32 +1 sir | T41 +1 sir | T58 +1 sir
